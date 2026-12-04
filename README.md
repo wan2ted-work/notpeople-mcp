@@ -56,6 +56,14 @@ Tools: celebex_refs, celebex_catalogue, celebex_creator, celebex_budget_plan.
 Brands that sign in get more tools (listing creators, building a campaign) at
 `https://celebex.notpeople.ai/mcp/account`, with OAuth and their Celebex login.
 
+## Try before you connect
+Each server has a Glama connector page, where you can browse its tools, see the quality score and call
+the server from the online MCP Inspector:
+
+- NotPeople Tools: https://glama.ai/mcp/connectors/ai.notpeople/not-people-tools
+- NotPeople MCP: https://glama.ai/mcp/connectors/ai.notpeople.aicb/not-people-mcp
+- Celebex: https://glama.ai/mcp/connectors/ai.notpeople/celebex
+
 ## Links
 - NotPeople: https://notpeople.ai · tools: https://notpeople.ai/tools · setup: https://notpeople.ai/mcp/setup
 - Celebex: https://celebex.notpeople.ai · https://celebex.notpeople.ai/llms.txt
