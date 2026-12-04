@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.notpeople/mcp",
+  "description": "Social media MCP: X without an API key, Reddit, Instagram, TikTok, YouTube; video editing; posting.",
+  "title": "NotPeople MCP",
+  "version": "1.0.1",
+  "websiteUrl": "https://notpeople.ai/mcp-server",
+  "icons": [
+    {
+      "src": "https://notpeople.ai/brand/notpeople-mark-1024.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aicb.notpeople.ai/mcp",
+      "headers": [
+        {
+          "description": "Bearer <your NotPeople MCP key from https://notpeople.ai/mcp/setup>",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

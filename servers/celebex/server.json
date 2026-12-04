@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.notpeople/celebex",
+  "description": "Search and price 600+ X creators in AI, crypto and tech; plan a sponsored post campaign by budget.",
+  "title": "Celebex",
+  "version": "1.0.0",
+  "websiteUrl": "https://celebex.notpeople.ai",
+  "icons": [
+    {
+      "src": "https://celebex.notpeople.ai/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://celebex.notpeople.ai/mcp"
+    }
+  ]
+}

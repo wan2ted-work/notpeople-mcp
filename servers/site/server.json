@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.notpeople/site",
+  "description": "Free X and Reddit tools, no key: shadowban, monetization and influencer checks, thread unroll.",
+  "title": "NotPeople Tools",
+  "version": "1.0.0",
+  "websiteUrl": "https://notpeople.ai/tools",
+  "icons": [
+    {
+      "src": "https://notpeople.ai/brand/notpeople-mark-1024.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://notpeople.ai/mcp"
+    }
+  ]
+}
